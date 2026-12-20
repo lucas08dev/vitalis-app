@@ -87,6 +87,6 @@ e a da interface em [`frontend/README.md`](frontend/README.md).
 
 ---
 
-Gostou do projeto? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/SEU_PERFIL).
+Gostou do projeto? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/lucas-silva-de-abreu/).
 
 © 2026 · Todos os direitos reservados.
