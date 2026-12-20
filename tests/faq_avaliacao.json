@@ -1,0 +1,258 @@
+[
+ {
+  "frase": "esse total de alunos conta quem parou de treinar?",
+  "esperado": "alunos_ativos"
+ },
+ {
+  "frase": "qual é o meu número atual de clientes ativos",
+  "esperado": "alunos_ativos"
+ },
+ {
+  "frase": "o número de sessões do dia considera cancelamento?",
+  "esperado": "sessoes_hoje"
+ },
+ {
+  "frase": "meu total de consultas pra hoje",
+  "esperado": "sessoes_hoje"
+ },
+ {
+  "frase": "consigo encaixar mais gente hoje?",
+  "esperado": "horarios_livres"
+ },
+ {
+  "frase": "por que diz que tenho 3 horários livres",
+  "esperado": "horarios_livres"
+ },
+ {
+  "frase": "me explica o cálculo da taxa de comparecimento",
+  "esperado": "comparecimento"
+ },
+ {
+  "frase": "minha taxa de presença tá em 70%, o que entra nela?",
+  "esperado": "comparecimento"
+ },
+ {
+  "frase": "não entendi esse p.p.",
+  "esperado": "pontos_percentuais"
+ },
+ {
+  "frase": "pp é a mesma coisa que por cento?",
+  "esperado": "pontos_percentuais"
+ },
+ {
+  "frase": "o que indica a flecha verde do card",
+  "esperado": "cores_setas"
+ },
+ {
+  "frase": "tem uma seta pra baixo, isso é ruim?",
+  "esperado": "cores_setas"
+ },
+ {
+  "frase": "a taxa de comparecimento aparece só com um risco",
+  "esperado": "sem_taxa"
+ },
+ {
+  "frase": "não aparece porcentagem de presença, por quê?",
+  "esperado": "sem_taxa"
+ },
+ {
+  "frase": "posso clicar nas listras da faixa do dia?",
+  "esperado": "seu_dia"
+ },
+ {
+  "frase": "o que são os retângulos coloridos em seu dia",
+  "esperado": "seu_dia"
+ },
+ {
+  "frase": "quero abrir a agenda aos sábados à tarde",
+  "esperado": "sem_expediente"
+ },
+ {
+  "frase": "diz que hoje estou sem expediente",
+  "esperado": "sem_expediente"
+ },
+ {
+  "frase": "qual aluno vem agora",
+  "esperado": "proximas"
+ },
+ {
+  "frase": "só vejo seis sessões na lista, cadê o resto?",
+  "esperado": "proximas"
+ },
+ {
+  "frase": "o que faço com as sessões que aguardam registro",
+  "esperado": "aguardando"
+ },
+ {
+  "frase": "a sessão de segunda já passou e não foi registrada",
+  "esperado": "aguardando"
+ },
+ {
+  "frase": "ele não veio hoje, onde marco?",
+  "esperado": "presenca_falta"
+ },
+ {
+  "frase": "como confirmo a presença da aluna",
+  "esperado": "presenca_falta"
+ },
+ {
+  "frase": "quero olhar a semana anterior nas barras",
+  "esperado": "grafico_semana"
+ },
+ {
+  "frase": "pra que serve o gráfico da semana",
+  "esperado": "grafico_semana"
+ },
+ {
+  "frase": "como leio o gráfico de pizza dos atendimentos",
+  "esperado": "distribuicao"
+ },
+ {
+  "frase": "qual porcentagem das minhas sessões é avaliação",
+  "esperado": "distribuicao"
+ },
+ {
+  "frase": "o gráfico de cadastros mostra quantos meses?",
+  "esperado": "crescimento"
+ },
+ {
+  "frase": "onde vejo se minha base de alunos cresceu",
+  "esperado": "crescimento"
+ },
+ {
+  "frase": "quero agendar um treino pra sexta",
+  "esperado": "agendar"
+ },
+ {
+  "frase": "onde clico pra marcar sessão",
+  "esperado": "agendar"
+ },
+ {
+  "frase": "preciso passar a consulta da Ana pra outro horário",
+  "esperado": "reagendar"
+ },
+ {
+  "frase": "o aluno desistiu, como cancelo a sessão?",
+  "esperado": "reagendar"
+ },
+ {
+  "frase": "como faço o cadastro de um novo paciente",
+  "esperado": "cadastrar"
+ },
+ {
+  "frase": "quero inserir uma aluna no sistema",
+  "esperado": "cadastrar"
+ },
+ {
+  "frase": "como pesquiso o nome de um paciente",
+  "esperado": "buscar"
+ },
+ {
+  "frase": "onde procuro o perfil da Joana",
+  "esperado": "buscar"
+ },
+ {
+  "frase": "minhas sessões têm 30 minutos, como ajusto?",
+  "esperado": "duracao"
+ },
+ {
+  "frase": "dá pra trocar a duração de 60 pra 90",
+  "esperado": "duracao"
+ },
+ {
+  "frase": "como gero um arquivo com minhas sessões",
+  "esperado": "exportar"
+ },
+ {
+  "frase": "tem como passar o relatório pro excel",
+  "esperado": "exportar"
+ },
+ {
+  "frase": "onde registro o peso e a gordura da aluna",
+  "esperado": "evolucao"
+ },
+ {
+  "frase": "quero anotar as cargas do treino",
+  "esperado": "evolucao"
+ },
+ {
+  "frase": "cadastrei um aluno e o número continua igual",
+  "esperado": "desatualizado"
+ },
+ {
+  "frase": "por que o painel não atualizou",
+  "esperado": "desatualizado"
+ },
+ {
+  "frase": "o painel deu erro e ficou vazio",
+  "esperado": "erro_carregar"
+ },
+ {
+  "frase": "fala que a api está fora do ar",
+  "esperado": "erro_carregar"
+ },
+ {
+  "frase": "meu nome tá escrito errado na saudação",
+  "esperado": "perfil"
+ },
+ {
+  "frase": "qualquer pessoa consegue entrar aqui sem senha?",
+  "esperado": "perfil"
+ },
+ {
+  "frase": "qual o melhor celular hoje",
+  "esperado": null
+ },
+ {
+  "frase": "posso dar dipirona pro paciente?",
+  "esperado": null
+ },
+ {
+  "frase": "cria uma ficha de treino pra hipertrofia",
+  "esperado": null
+ },
+ {
+  "frase": "que horas são no japão",
+  "esperado": null
+ },
+ {
+  "frase": "como parcelo a mensalidade no cartão",
+  "esperado": null
+ },
+ {
+  "frase": "quantos litros de água beber por dia",
+  "esperado": null
+ },
+ {
+  "frase": "quem escreveu dom casmurro",
+  "esperado": null
+ },
+ {
+  "frase": "e aí, beleza?",
+  "esperado": null
+ },
+ {
+  "frase": "aluno desmaiou no treino",
+  "esperado": null
+ },
+ {
+  "frase": "conecta com o google calendar?",
+  "esperado": null
+ },
+ {
+  "frase": "qual a raiz quadrada de 81",
+  "esperado": null
+ },
+ {
+  "frase": "recomende um livro",
+  "esperado": null
+ },
+ {
+  "frase": "qwerty",
+  "esperado": null
+ },
+ {
+  "frase": "o que causa hérnia de disco",
+  "esperado": null
+ }
+]
